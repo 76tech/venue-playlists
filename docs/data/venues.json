@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T15:34:50.496055+00:00",
+  "generated_at": "2026-11-30T19:18:14.708776+00:00",
   "cities": [
     {
       "name": "Pittsburgh",
@@ -13,15 +13,8 @@
           "cover": "assets/covers/mr-smalls-theatre-pgh.jpg",
           "calendar_url": "https://mrsmalls.com/listing/upcoming-theatre-events/",
           "stale": false,
-          "show_count": 11,
+          "show_count": 10,
           "shows": [
-            {
-              "artist": "WXXP Reunion Featuring The Affordable Floors and Generation XX - tributes to The Smiths, The Clash, The B-52's & The Cure",
-              "show_date": "2026-11-28",
-              "show_time": "19:00:00",
-              "support_acts": [],
-              "ticket_url": "https://www.ticketweb.com/event/wxxp-reunion-featuring-the-affordable-mr-smalls-theatre-tickets/14379014"
-            },
             {
               "artist": "Atreyu",
               "show_date": "2026-12-02",
@@ -127,15 +120,8 @@
           "cover": "assets/covers/club-cafe-pgh.jpg",
           "calendar_url": "https://www.clubcafelive.com/upcoming-shows",
           "stale": false,
-          "show_count": 10,
+          "show_count": 9,
           "shows": [
-            {
-              "artist": "MINKA",
-              "show_date": "2026-11-28",
-              "show_time": "20:00:00",
-              "support_acts": [],
-              "ticket_url": "https://www.ticketweb.com/event/minka-club-cafe-tickets/15003213"
-            },
             {
               "artist": "VALE\u0301",
               "show_date": "2026-12-08",
@@ -210,18 +196,8 @@
           "cover": "assets/covers/roxian-theatre-pgh.jpg",
           "calendar_url": "https://www.roxiantheatre.com/",
           "stale": false,
-          "show_count": 18,
+          "show_count": 17,
           "shows": [
-            {
-              "artist": "Punchline",
-              "show_date": "2026-11-28",
-              "show_time": "18:00:00",
-              "support_acts": [
-                "Driveways",
-                "Hit the Lights"
-              ],
-              "ticket_url": "https://www.ticketmaster.com/punchline-37-everywhere-20th-anniversary-show-mckees-rocks-pennsylvania-11-28-2026/event/16006466E9BFF46A"
-            },
             {
               "artist": "That Arena Rock Show",
               "show_date": "2026-12-04",
@@ -316,6 +292,13 @@
                 "Jack Schneider"
               ],
               "ticket_url": "https://www.ticketmaster.com/tommy-emmanuel-cgp-living-in-the-mckees-rocks-pennsylvania-01-28-2027/event/16006523CB4B9813"
+            },
+            {
+              "artist": "Shovels & Rope",
+              "show_date": "2027-02-17",
+              "show_time": "19:00:00",
+              "support_acts": [],
+              "ticket_url": "https://www.ticketmaster.com/shovels-rope-mckees-rocks-pennsylvania-02-17-2027/event/1600652ABD3E9CDD"
             }
           ]
         },
