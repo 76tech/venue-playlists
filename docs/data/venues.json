@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T19:18:14.708776+00:00",
+  "generated_at": "2026-12-02T02:39:35.317855+00:00",
   "cities": [
     {
       "name": "Pittsburgh",
@@ -13,7 +13,7 @@
           "cover": "assets/covers/mr-smalls-theatre-pgh.jpg",
           "calendar_url": "https://mrsmalls.com/listing/upcoming-theatre-events/",
           "stale": false,
-          "show_count": 10,
+          "show_count": 11,
           "shows": [
             {
               "artist": "Atreyu",
@@ -81,6 +81,13 @@
               "ticket_url": "https://www.ticketweb.com/event/saxsquatch-the-conspiracy-mr-smalls-theatre-tickets/14363464"
             },
             {
+              "artist": "Yoke Lore",
+              "show_date": "2027-03-06",
+              "show_time": "20:00:00",
+              "support_acts": [],
+              "ticket_url": "https://www.ticketweb.com/event/yoke-lore-kisses-mr-smalls-theatre-tickets/15066333"
+            },
+            {
               "artist": "Beast In Black",
               "show_date": "2027-03-20",
               "show_time": "20:00:00",
@@ -120,7 +127,7 @@
           "cover": "assets/covers/club-cafe-pgh.jpg",
           "calendar_url": "https://www.clubcafelive.com/upcoming-shows",
           "stale": false,
-          "show_count": 9,
+          "show_count": 10,
           "shows": [
             {
               "artist": "VALE\u0301",
@@ -142,6 +149,13 @@
               "show_time": "20:00:00",
               "support_acts": [],
               "ticket_url": "https://www.ticketweb.com/event/magnolia-boulevard-w-madison-hughes-club-cafe-tickets/14996973"
+            },
+            {
+              "artist": "Royal Haunts X SENSEISHUN",
+              "show_date": "2026-12-18",
+              "show_time": "21:00:00",
+              "support_acts": [],
+              "ticket_url": "https://www.ticketweb.com/event/royal-haunts-x-senseishun-club-cafe-tickets/15084513"
             },
             {
               "artist": "A Ray Charles Review performed by Clinton Clegg w/ backing band Check Your Bucket",
