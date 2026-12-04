@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T02:39:35.317855+00:00",
+  "generated_at": "2026-12-04T14:54:31.252438+00:00",
   "cities": [
     {
       "name": "Pittsburgh",
@@ -13,17 +13,8 @@
           "cover": "assets/covers/mr-smalls-theatre-pgh.jpg",
           "calendar_url": "https://mrsmalls.com/listing/upcoming-theatre-events/",
           "stale": false,
-          "show_count": 11,
+          "show_count": 13,
           "shows": [
-            {
-              "artist": "Atreyu",
-              "show_date": "2026-12-02",
-              "show_time": "19:00:00",
-              "support_acts": [
-                "aurorawave"
-              ],
-              "ticket_url": "https://www.ticketweb.com/event/atreyu-aurorawave-guides-mr-smalls-theatre-tickets/14266094"
-            },
             {
               "artist": "bleood",
               "show_date": "2026-12-05",
@@ -51,6 +42,13 @@
               "show_time": "20:00:00",
               "support_acts": [],
               "ticket_url": "https://www.ticketweb.com/event/smif-n-wessun-hosted-by-mr-smalls-theatre-tickets/14447094"
+            },
+            {
+              "artist": "Rjd2",
+              "show_date": "2027-02-05",
+              "show_time": "20:00:00",
+              "support_acts": [],
+              "ticket_url": "https://www.ticketweb.com/event/rjd2-mr-smalls-theatre-tickets/15055903"
             },
             {
               "artist": "Bob Marley Birthday Celebration - Pittsburgh Reggae Allstars",
@@ -95,6 +93,15 @@
                 "Gloryhammer"
               ],
               "ticket_url": "https://www.ticketweb.com/event/beast-in-black-gloryhammer-mr-smalls-theatre-tickets/15053063"
+            },
+            {
+              "artist": "Rasputina",
+              "show_date": "2027-04-01",
+              "show_time": "20:00:00",
+              "support_acts": [
+                "Buffalo Nichols"
+              ],
+              "ticket_url": "https://www.ticketweb.com/event/rasputina-buffalo-nichols-mr-smalls-theatre-tickets/14450624"
             }
           ]
         },
@@ -107,7 +114,7 @@
           "cover": "assets/covers/thunderbird-music-hall-pgh.jpg",
           "calendar_url": "https://thunderbirdmusichall.com/shows/",
           "stale": false,
-          "show_count": 1,
+          "show_count": 2,
           "shows": [
             {
               "artist": "The Back Alley",
@@ -115,6 +122,13 @@
               "show_time": "20:00:00",
               "support_acts": [],
               "ticket_url": "https://www.etix.com/ticket/p/35565593/the-back-alley-pittsburgh-thunderbird-caf%C3%A9-music-hall"
+            },
+            {
+              "artist": "Bryan Andrews",
+              "show_date": "2027-04-01",
+              "show_time": "20:00:00",
+              "support_acts": [],
+              "ticket_url": "https://www.etix.com/ticket/p/54836522/bryan-andrews-pittsburgh-thunderbird-caf%C3%A9-music-hall"
             }
           ]
         },
@@ -325,7 +339,7 @@
           "cover": "assets/covers/spirit-hall-pgh.jpg",
           "calendar_url": "https://www.spiritpgh.com/calendar",
           "stale": false,
-          "show_count": 7,
+          "show_count": 8,
           "shows": [
             {
               "artist": "Merce Lemon",
@@ -377,6 +391,15 @@
               "show_time": "19:00:00",
               "support_acts": [],
               "ticket_url": "https://www.ticketmaster.com/roar-pittsburgh-pennsylvania-03-13-2027/event/16006569A66D664A"
+            },
+            {
+              "artist": "Elder",
+              "show_date": "2027-04-03",
+              "show_time": "19:00:00",
+              "support_acts": [
+                "Blackwater Holylight"
+              ],
+              "ticket_url": "https://www.ticketmaster.com/elder-21-pittsburgh-pennsylvania-04-03-2027/event/1600655DAA887F7C"
             }
           ]
         }
