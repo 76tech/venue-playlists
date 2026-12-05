@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T14:54:31.252438+00:00",
+  "generated_at": "2026-12-05T15:40:27.656593+00:00",
   "cities": [
     {
       "name": "Pittsburgh",
@@ -141,7 +141,7 @@
           "cover": "assets/covers/club-cafe-pgh.jpg",
           "calendar_url": "https://www.clubcafelive.com/upcoming-shows",
           "stale": false,
-          "show_count": 10,
+          "show_count": 11,
           "shows": [
             {
               "artist": "VALE\u0301",
@@ -207,6 +207,13 @@
               "ticket_url": "https://www.ticketweb.com/event/low-water-club-cafe-tickets/15067943"
             },
             {
+              "artist": "Gracie Yates & Brock Burton",
+              "show_date": "2027-03-04",
+              "show_time": "20:00:00",
+              "support_acts": [],
+              "ticket_url": "https://www.ticketweb.com/event/gracie-yates-brock-burton-club-cafe-tickets/15087723"
+            },
+            {
               "artist": "Cory Branan",
               "show_date": "2027-03-11",
               "show_time": "20:00:00",
@@ -224,15 +231,8 @@
           "cover": "assets/covers/roxian-theatre-pgh.jpg",
           "calendar_url": "https://www.roxiantheatre.com/",
           "stale": false,
-          "show_count": 17,
+          "show_count": 18,
           "shows": [
-            {
-              "artist": "That Arena Rock Show",
-              "show_date": "2026-12-04",
-              "show_time": "19:00:00",
-              "support_acts": [],
-              "ticket_url": "https://www.ticketmaster.com/that-arena-rock-show-mckees-rocks-pennsylvania-12-04-2026/event/160064B4BCCBA538"
-            },
             {
               "artist": "GWAR",
               "show_date": "2026-12-06",
@@ -327,6 +327,13 @@
               "show_time": "19:00:00",
               "support_acts": [],
               "ticket_url": "https://www.ticketmaster.com/shovels-rope-mckees-rocks-pennsylvania-02-17-2027/event/1600652ABD3E9CDD"
+            },
+            {
+              "artist": "CHVRCHES",
+              "show_date": "2027-02-20",
+              "show_time": "19:00:00",
+              "support_acts": [],
+              "ticket_url": "https://www.ticketmaster.com/chvrches-live-2027-mckees-rocks-pennsylvania-02-20-2027/event/1600654FE394BE60"
             }
           ]
         },
