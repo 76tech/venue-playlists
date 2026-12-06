@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T15:40:27.656593+00:00",
+  "generated_at": "2026-12-06T15:42:01.883901+00:00",
   "cities": [
     {
       "name": "Pittsburgh",
@@ -13,15 +13,8 @@
           "cover": "assets/covers/mr-smalls-theatre-pgh.jpg",
           "calendar_url": "https://mrsmalls.com/listing/upcoming-theatre-events/",
           "stale": false,
-          "show_count": 13,
+          "show_count": 12,
           "shows": [
-            {
-              "artist": "bleood",
-              "show_date": "2026-12-05",
-              "show_time": "20:00:00",
-              "support_acts": [],
-              "ticket_url": "https://www.ticketweb.com/event/bleood-mr-smalls-theatre-tickets/15036923"
-            },
             {
               "artist": "Voodoo Glow Skulls",
               "show_date": "2026-12-10",
@@ -102,6 +95,13 @@
                 "Buffalo Nichols"
               ],
               "ticket_url": "https://www.ticketweb.com/event/rasputina-buffalo-nichols-mr-smalls-theatre-tickets/14450624"
+            },
+            {
+              "artist": "Shalerpalooza XI Rock N Roll Rebirth The Return - Class Funds Concert Benefiting Shaler Area High School Students",
+              "show_date": "2027-04-03",
+              "show_time": "19:30:00",
+              "support_acts": [],
+              "ticket_url": "https://www.ticketweb.com/event/shalerpalooza-xi-rock-n-roll-mr-smalls-theatre-tickets/14347044"
             }
           ]
         },
@@ -141,7 +141,7 @@
           "cover": "assets/covers/club-cafe-pgh.jpg",
           "calendar_url": "https://www.clubcafelive.com/upcoming-shows",
           "stale": false,
-          "show_count": 11,
+          "show_count": 12,
           "shows": [
             {
               "artist": "VALE\u0301",
@@ -170,6 +170,13 @@
               "show_time": "21:00:00",
               "support_acts": [],
               "ticket_url": "https://www.ticketweb.com/event/royal-haunts-x-senseishun-club-cafe-tickets/15084513"
+            },
+            {
+              "artist": "Bill Deasy's Annual Boxing Day",
+              "show_date": "2026-12-26",
+              "show_time": "20:00:00",
+              "support_acts": [],
+              "ticket_url": "https://www.ticketweb.com/event/bill-deasys-annual-boxing-day-club-cafe-tickets/15092833"
             },
             {
               "artist": "A Ray Charles Review performed by Clinton Clegg w/ backing band Check Your Bucket",
