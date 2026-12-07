@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T15:42:01.883901+00:00",
+  "generated_at": "2026-12-07T19:40:30.506883+00:00",
   "cities": [
     {
       "name": "Pittsburgh",
@@ -13,7 +13,7 @@
           "cover": "assets/covers/mr-smalls-theatre-pgh.jpg",
           "calendar_url": "https://mrsmalls.com/listing/upcoming-theatre-events/",
           "stale": false,
-          "show_count": 12,
+          "show_count": 13,
           "shows": [
             {
               "artist": "Voodoo Glow Skulls",
@@ -241,17 +241,6 @@
           "show_count": 18,
           "shows": [
             {
-              "artist": "GWAR",
-              "show_date": "2026-12-06",
-              "show_time": "18:00:00",
-              "support_acts": [
-                "Midnight",
-                "Mac Sabbath",
-                "X-Cops"
-              ],
-              "ticket_url": "https://www.ticketmaster.com/gwar-mckees-rocks-pennsylvania-12-06-2026/event/16006496E80BB6A1"
-            },
-            {
               "artist": "Dax",
               "show_date": "2026-12-08",
               "show_time": "19:00:00",
@@ -341,6 +330,13 @@
               "show_time": "19:00:00",
               "support_acts": [],
               "ticket_url": "https://www.ticketmaster.com/chvrches-live-2027-mckees-rocks-pennsylvania-02-20-2027/event/1600654FE394BE60"
+            },
+            {
+              "artist": "Niko Moon",
+              "show_date": "2027-03-06",
+              "show_time": "19:00:00",
+              "support_acts": [],
+              "ticket_url": "https://www.ticketmaster.com/niko-moon-back-to-my-roots-mckees-rocks-pennsylvania-03-06-2027/event/16006542D487CE43"
             }
           ]
         },

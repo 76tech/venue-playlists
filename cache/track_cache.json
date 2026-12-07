@@ -8338,5 +8338,39 @@
       "artist": "The Laurie Berkner Band"
     }
   ],
-  "Bill Deasy's Annual Boxing Day": []
+  "Bill Deasy's Annual Boxing Day": [],
+  "Noah Rinker": [
+    {
+      "uri": "spotify:track:7h7dOssdchfLK9GQ2NQBOT",
+      "name": "Save My Soul",
+      "artist": "Noah Rinker"
+    },
+    {
+      "uri": "spotify:track:4ahVNbbhPycMPbW5ZMNuCo",
+      "name": "Wherever I Go",
+      "artist": "Noah Rinker"
+    },
+    {
+      "uri": "spotify:track:1F9Pa2bmnmq8nqu8WzlhDM",
+      "name": "Don't Give Up On Me",
+      "artist": "Noah Rinker"
+    }
+  ],
+  "Cigarettes @ Sunset": [
+    {
+      "uri": "spotify:track:75cizOCN0zzolG0PY5IS4U",
+      "name": "Gasoline",
+      "artist": "Cigarettes @ Sunset"
+    },
+    {
+      "uri": "spotify:track:4fIHkwFU2L36TqKrDtUWey",
+      "name": "Appalachian Raised",
+      "artist": "Cigarettes @ Sunset"
+    },
+    {
+      "uri": "spotify:track:4VwxCRrx0uJdNH54YOfMQe",
+      "name": "My Fix",
+      "artist": "Cigarettes @ Sunset"
+    }
+  ]
 }
