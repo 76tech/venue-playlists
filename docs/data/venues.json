@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T18:32:40.484726+00:00",
+  "generated_at": "2026-12-09T21:06:30.924560+00:00",
   "cities": [
     {
       "name": "Pittsburgh",
@@ -141,15 +141,8 @@
           "cover": "assets/covers/club-cafe-pgh.jpg",
           "calendar_url": "https://www.clubcafelive.com/upcoming-shows",
           "stale": false,
-          "show_count": 12,
+          "show_count": 13,
           "shows": [
-            {
-              "artist": "VALE\u0301",
-              "show_date": "2026-12-08",
-              "show_time": "20:00:00",
-              "support_acts": [],
-              "ticket_url": "https://www.ticketweb.com/event/vale-wsg-dejah-monea-club-cafe-tickets/14211584"
-            },
             {
               "artist": "While I Was Sleep - The Launch Party",
               "show_date": "2026-12-11",
@@ -193,6 +186,13 @@
               "ticket_url": "https://www.ticketweb.com/event/good-n-country-live-band-club-cafe-tickets/14435834"
             },
             {
+              "artist": "The Honey Badgers wsg/ Coltt Winter Lepley",
+              "show_date": "2027-01-21",
+              "show_time": "20:00:00",
+              "support_acts": [],
+              "ticket_url": "https://www.ticketweb.com/event/the-honey-badgers-wsg-coltt-club-cafe-tickets/15098473"
+            },
+            {
               "artist": "Calling Me Home Celebrating the music of Gram Parsons & Emmy Lou Harris",
               "show_date": "2027-01-22",
               "show_time": "20:00:00",
@@ -214,18 +214,18 @@
               "ticket_url": "https://www.ticketweb.com/event/low-water-club-cafe-tickets/15067943"
             },
             {
+              "artist": "Rodeo w/ special guest Long Gone",
+              "show_date": "2027-02-23",
+              "show_time": "20:00:00",
+              "support_acts": [],
+              "ticket_url": "https://www.ticketweb.com/event/rodeo-w-special-guest-long-club-cafe-tickets/15102203"
+            },
+            {
               "artist": "Gracie Yates & Brock Burton",
               "show_date": "2027-03-04",
               "show_time": "20:00:00",
               "support_acts": [],
               "ticket_url": "https://www.ticketweb.com/event/gracie-yates-brock-burton-club-cafe-tickets/15087723"
-            },
-            {
-              "artist": "Cory Branan",
-              "show_date": "2027-03-11",
-              "show_time": "20:00:00",
-              "support_acts": [],
-              "ticket_url": "https://www.ticketweb.com/event/cory-branan-club-cafe-tickets/14377564"
             }
           ]
         },
@@ -240,15 +240,6 @@
           "stale": false,
           "show_count": 18,
           "shows": [
-            {
-              "artist": "Dax",
-              "show_date": "2026-12-08",
-              "show_time": "19:00:00",
-              "support_acts": [
-                "Thunderstorm Artis"
-              ],
-              "ticket_url": "https://www.ticketmaster.com/dax-the-anger-management-tour-mckees-rocks-pennsylvania-12-08-2026/event/160064ACE54FC622"
-            },
             {
               "artist": "The Taylor Party: Taylor Night",
               "show_date": "2026-12-11",
@@ -330,6 +321,15 @@
               "show_time": "19:00:00",
               "support_acts": [],
               "ticket_url": "https://www.ticketmaster.com/chvrches-live-2027-mckees-rocks-pennsylvania-02-20-2027/event/1600654FE394BE60"
+            },
+            {
+              "artist": "Twista",
+              "show_date": "2027-03-02",
+              "show_time": "19:00:00",
+              "support_acts": [
+                "Bizzy Bone"
+              ],
+              "ticket_url": "https://www.ticketmaster.com/twista-bizzy-bone-the-truth-tour-mckees-rocks-pennsylvania-03-02-2027/event/16006578A5775184"
             },
             {
               "artist": "Niko Moon",
