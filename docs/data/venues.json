@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T21:06:30.924560+00:00",
+  "generated_at": "2026-12-10T22:51:04.103253+00:00",
   "cities": [
     {
       "name": "Pittsburgh",
@@ -15,13 +15,6 @@
           "stale": false,
           "show_count": 13,
           "shows": [
-            {
-              "artist": "Voodoo Glow Skulls",
-              "show_date": "2026-12-10",
-              "show_time": "20:00:00",
-              "support_acts": [],
-              "ticket_url": "https://www.ticketweb.com/event/voodoo-glow-skulls-the-koffin-mr-smalls-theatre-tickets/15032063"
-            },
             {
               "artist": "Start Making Sense - a Tribute to Talking Heads",
               "show_date": "2026-12-11",
@@ -65,7 +58,7 @@
               "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7o_z"
             },
             {
-              "artist": "Saxsquatch - The Conspiracy Theory Tour",
+              "artist": "Saxsquatch - The Conspiracy Theory Tour with DJ Afterthought",
               "show_date": "2027-02-19",
               "show_time": "20:00:00",
               "support_acts": [],
@@ -102,6 +95,13 @@
               "show_time": "19:30:00",
               "support_acts": [],
               "ticket_url": "https://www.ticketweb.com/event/shalerpalooza-xi-rock-n-roll-mr-smalls-theatre-tickets/14347044"
+            },
+            {
+              "artist": "Noah Rinker",
+              "show_date": "2027-04-06",
+              "show_time": "20:00:00",
+              "support_acts": [],
+              "ticket_url": "https://www.ticketweb.com/event/noah-rinker-mr-smalls-theatre-tickets/14425084"
             }
           ]
         },
@@ -141,7 +141,7 @@
           "cover": "assets/covers/club-cafe-pgh.jpg",
           "calendar_url": "https://www.clubcafelive.com/upcoming-shows",
           "stale": false,
-          "show_count": 13,
+          "show_count": 17,
           "shows": [
             {
               "artist": "While I Was Sleep - The Launch Party",
@@ -179,11 +179,32 @@
               "ticket_url": "https://www.ticketweb.com/event/a-ray-charles-review-performed-club-cafe-tickets/15066643"
             },
             {
+              "artist": "Beauty Slap",
+              "show_date": "2026-12-31",
+              "show_time": "21:30:00",
+              "support_acts": [],
+              "ticket_url": "https://www.ticketweb.com/event/beauty-slap-club-cafe-tickets/15104273"
+            },
+            {
+              "artist": "Pressing Strings",
+              "show_date": "2027-01-07",
+              "show_time": "20:00:00",
+              "support_acts": [],
+              "ticket_url": "https://www.ticketweb.com/event/pressing-strings-club-cafe-tickets/15098673"
+            },
+            {
               "artist": "Good 'N Country, live band two step and partner dancing presented by Dave Shepherd and Steel City Squares",
               "show_date": "2027-01-08",
               "show_time": "20:00:00",
               "support_acts": [],
               "ticket_url": "https://www.ticketweb.com/event/good-n-country-live-band-club-cafe-tickets/14435834"
+            },
+            {
+              "artist": "6TH RAVE EMO NITE",
+              "show_date": "2027-01-16",
+              "show_time": "20:00:00",
+              "support_acts": [],
+              "ticket_url": "https://www.ticketweb.com/event/6th-rave-emo-nite-club-cafe-tickets/15104523"
             },
             {
               "artist": "The Honey Badgers wsg/ Coltt Winter Lepley",
@@ -205,27 +226,6 @@
               "show_time": "20:00:00",
               "support_acts": [],
               "ticket_url": "https://www.ticketweb.com/event/joey-harkum-club-cafe-tickets/14385074"
-            },
-            {
-              "artist": "Low Water",
-              "show_date": "2027-02-19",
-              "show_time": "20:00:00",
-              "support_acts": [],
-              "ticket_url": "https://www.ticketweb.com/event/low-water-club-cafe-tickets/15067943"
-            },
-            {
-              "artist": "Rodeo w/ special guest Long Gone",
-              "show_date": "2027-02-23",
-              "show_time": "20:00:00",
-              "support_acts": [],
-              "ticket_url": "https://www.ticketweb.com/event/rodeo-w-special-guest-long-club-cafe-tickets/15102203"
-            },
-            {
-              "artist": "Gracie Yates & Brock Burton",
-              "show_date": "2027-03-04",
-              "show_time": "20:00:00",
-              "support_acts": [],
-              "ticket_url": "https://www.ticketweb.com/event/gracie-yates-brock-burton-club-cafe-tickets/15087723"
             }
           ]
         },
@@ -238,7 +238,7 @@
           "cover": "assets/covers/roxian-theatre-pgh.jpg",
           "calendar_url": "https://www.roxiantheatre.com/",
           "stale": false,
-          "show_count": 18,
+          "show_count": 19,
           "shows": [
             {
               "artist": "The Taylor Party: Taylor Night",

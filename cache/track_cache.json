@@ -8391,5 +8391,75 @@
       "name": "Slow Jamz",
       "artist": "Twista"
     }
+  ],
+  "Saxsquatch - The Conspiracy Theory Tour with DJ Afterthought": [
+    {
+      "uri": "spotify:track:5OvTSgKhU9zu7G9L9Tq6Ut",
+      "name": "Squatchology",
+      "artist": "Saxsquatch"
+    },
+    {
+      "uri": "spotify:track:3i1HBIJm04z2lOkNEIbOx3",
+      "name": "Epic Saxsquatch",
+      "artist": "Saxsquatch"
+    },
+    {
+      "uri": "spotify:track:5HTZtKOrLif1rK8RrSR8Zj",
+      "name": "Sax Squad",
+      "artist": "Saxsquatch"
+    }
+  ],
+  "Beauty Slap": [
+    {
+      "uri": "spotify:track:1qZjMtDExZI6HYotkxsRmq",
+      "name": "The Fruit",
+      "artist": "Beauty Slap"
+    },
+    {
+      "uri": "spotify:track:3vOF7qtoTjiqlknuijluQE",
+      "name": "Tasty (feat. Matt Powell Palm)",
+      "artist": "Beauty Slap"
+    },
+    {
+      "uri": "spotify:track:25B2cE1iiYeYX9wHO4O2k3",
+      "name": "Wop De Wop",
+      "artist": "Beauty Slap"
+    }
+  ],
+  "Pressing Strings": [
+    {
+      "uri": "spotify:track:4mZyVmS6EPzf7CPlhnYltm",
+      "name": "Going to California",
+      "artist": "Pressing Strings"
+    },
+    {
+      "uri": "spotify:track:55iOz7Exmx7HeL0SbgVlVe",
+      "name": "Standing Outside a Broken Phone Booth With Money in My Hand",
+      "artist": "Pressing Strings"
+    },
+    {
+      "uri": "spotify:track:0ecjF9Pu9ouzj3TYbjxYeO",
+      "name": "Brave",
+      "artist": "Pressing Strings"
+    }
+  ],
+  "6TH RAVE EMO NITE": [],
+  "Uncle Strut Presents: Until The Sun Comes Up Tour": [],
+  "Chiodos": [
+    {
+      "uri": "spotify:track:6p4jnIWFWyLz0zUo2RD9iu",
+      "name": "Baby, You Wouldn't Last A Minute On The Creek",
+      "artist": "Chiodos"
+    },
+    {
+      "uri": "spotify:track:6GKhlcZeyEW9Y5ZLZ37HZ3",
+      "name": "The Words \"Best Friend\" Become Redefined",
+      "artist": "Chiodos"
+    },
+    {
+      "uri": "spotify:track:7ggui6l9tJaUixcqr7pQIK",
+      "name": "There's No Penguins In Alaska",
+      "artist": "Chiodos"
+    }
   ]
 }
