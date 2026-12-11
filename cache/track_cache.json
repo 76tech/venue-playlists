@@ -8461,5 +8461,22 @@
       "name": "There's No Penguins In Alaska",
       "artist": "Chiodos"
     }
+  ],
+  "Beach Bunny": [
+    {
+      "uri": "spotify:track:3frZl6bno6us1TLjr6PZ4h",
+      "name": "Prom Queen",
+      "artist": "Beach Bunny"
+    },
+    {
+      "uri": "spotify:track:1CQYKndmQR1bMvOSZrq2Lq",
+      "name": "Sports",
+      "artist": "Beach Bunny"
+    },
+    {
+      "uri": "spotify:track:7fKqzZlS2em2fwDkKvSJZA",
+      "name": "Cloud 9",
+      "artist": "Beach Bunny"
+    }
   ]
 }

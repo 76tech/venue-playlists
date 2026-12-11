@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T22:51:04.103253+00:00",
+  "generated_at": "2026-12-11T23:35:22.677003+00:00",
   "cities": [
     {
       "name": "Pittsburgh",
@@ -13,15 +13,8 @@
           "cover": "assets/covers/mr-smalls-theatre-pgh.jpg",
           "calendar_url": "https://mrsmalls.com/listing/upcoming-theatre-events/",
           "stale": false,
-          "show_count": 13,
+          "show_count": 14,
           "shows": [
-            {
-              "artist": "Start Making Sense - a Tribute to Talking Heads",
-              "show_date": "2026-12-11",
-              "show_time": "20:00:00",
-              "support_acts": [],
-              "ticket_url": "https://www.ticketweb.com/event/start-making-sense-mr-smalls-theatre-tickets/14313964"
-            },
             {
               "artist": "Smif-N-Wessun",
               "show_date": "2027-01-16",
@@ -102,6 +95,13 @@
               "show_time": "20:00:00",
               "support_acts": [],
               "ticket_url": "https://www.ticketweb.com/event/noah-rinker-mr-smalls-theatre-tickets/14425084"
+            },
+            {
+              "artist": "King Buffalo",
+              "show_date": "2027-04-09",
+              "show_time": "20:00:00",
+              "support_acts": [],
+              "ticket_url": "https://www.ticketweb.com/event/king-buffalo-doomsayer-tour-mr-smalls-theatre-tickets/15082633"
             }
           ]
         },
@@ -141,15 +141,8 @@
           "cover": "assets/covers/club-cafe-pgh.jpg",
           "calendar_url": "https://www.clubcafelive.com/upcoming-shows",
           "stale": false,
-          "show_count": 17,
+          "show_count": 16,
           "shows": [
-            {
-              "artist": "While I Was Sleep - The Launch Party",
-              "show_date": "2026-12-11",
-              "show_time": "20:00:00",
-              "support_acts": [],
-              "ticket_url": "https://www.ticketweb.com/event/while-i-was-sleep-club-cafe-tickets/14439754"
-            },
             {
               "artist": "Magnolia Boulevard w/ Madison Hughes",
               "show_date": "2026-12-16",
@@ -226,6 +219,13 @@
               "show_time": "20:00:00",
               "support_acts": [],
               "ticket_url": "https://www.ticketweb.com/event/joey-harkum-club-cafe-tickets/14385074"
+            },
+            {
+              "artist": "Low Water",
+              "show_date": "2027-02-19",
+              "show_time": "20:00:00",
+              "support_acts": [],
+              "ticket_url": "https://www.ticketweb.com/event/low-water-club-cafe-tickets/15067943"
             }
           ]
         },
@@ -238,15 +238,8 @@
           "cover": "assets/covers/roxian-theatre-pgh.jpg",
           "calendar_url": "https://www.roxiantheatre.com/",
           "stale": false,
-          "show_count": 19,
+          "show_count": 18,
           "shows": [
-            {
-              "artist": "The Taylor Party: Taylor Night",
-              "show_date": "2026-12-11",
-              "show_time": "20:00:00",
-              "support_acts": [],
-              "ticket_url": "https://www.ticketmaster.com/the-taylor-party-the-ts-dance-mckees-rocks-pennsylvania-12-11-2026/event/160064EAD46B934E"
-            },
             {
               "artist": "Montell Fish",
               "show_date": "2026-12-12",
@@ -337,6 +330,15 @@
               "show_time": "19:00:00",
               "support_acts": [],
               "ticket_url": "https://www.ticketmaster.com/niko-moon-back-to-my-roots-mckees-rocks-pennsylvania-03-06-2027/event/16006542D487CE43"
+            },
+            {
+              "artist": "Alaska Thunderfuck",
+              "show_date": "2027-03-16",
+              "show_time": "19:00:00",
+              "support_acts": [
+                "ALASKA"
+              ],
+              "ticket_url": "https://www.ticketmaster.com/alaska-thunderfck-the-revolution-tour-mckees-rocks-pennsylvania-03-16-2027/event/16006523BEFB86D4"
             }
           ]
         },
