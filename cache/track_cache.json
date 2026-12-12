@@ -8478,5 +8478,22 @@
       "name": "Cloud 9",
       "artist": "Beach Bunny"
     }
+  ],
+  "VNV Nation": [
+    {
+      "uri": "spotify:track:2h90T02jHEfnEAtnq4Mz7n",
+      "name": "Illusion",
+      "artist": "VNV Nation"
+    },
+    {
+      "uri": "spotify:track:3Txvo462GmrgDS3mmlEtkK",
+      "name": "Chrome",
+      "artist": "VNV Nation"
+    },
+    {
+      "uri": "spotify:track:0f8UJI1osudTTdB7CRh7bF",
+      "name": "Control",
+      "artist": "VNV Nation"
+    }
   ]
 }
