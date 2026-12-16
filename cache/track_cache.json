@@ -8547,5 +8547,56 @@
       "name": "Take Back The Power",
       "artist": "The Interrupters"
     }
+  ],
+  "Lettuce": [
+    {
+      "uri": "spotify:track:1wZc8QBnlxQZbE6lZc6QOy",
+      "name": "Phyllis",
+      "artist": "Lettuce"
+    },
+    {
+      "uri": "spotify:track:1da6XFL8cThblY2yvJLEBM",
+      "name": "The Force",
+      "artist": "Lettuce"
+    },
+    {
+      "uri": "spotify:track:3OQykUAY3flk8ZTfzp5VAl",
+      "name": "Mt. Crushmore",
+      "artist": "Lettuce"
+    }
+  ],
+  "Squeaky Feet": [
+    {
+      "uri": "spotify:track:3jrosAnzj9xJvP0ZxWTqvB",
+      "name": "Pantomime",
+      "artist": "Squeaky Feet"
+    },
+    {
+      "uri": "spotify:track:50ATz7ZJg8WqPFdydUsjde",
+      "name": "Countdown",
+      "artist": "Squeaky Feet"
+    },
+    {
+      "uri": "spotify:track:1QgFkBwvI0JgqJDzewgp5j",
+      "name": "Brainrot",
+      "artist": "Squeaky Feet"
+    }
+  ],
+  "Nothing But Thieves": [
+    {
+      "uri": "spotify:track:454I78HEySdcHE8fcVabTb",
+      "name": "Amsterdam",
+      "artist": "Nothing But Thieves"
+    },
+    {
+      "uri": "spotify:track:15I2gq8Nill5zwxabTFD6f",
+      "name": "If I Get High",
+      "artist": "Nothing But Thieves"
+    },
+    {
+      "uri": "spotify:track:2vpO3zMJ82SxEY1MzjNNrp",
+      "name": "Evolution",
+      "artist": "Nothing But Thieves"
+    }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T02:22:41.144905+00:00",
+  "generated_at": "2026-12-16T17:16:46.663804+00:00",
   "cities": [
     {
       "name": "Pittsburgh",
@@ -13,7 +13,7 @@
           "cover": "assets/covers/mr-smalls-theatre-pgh.jpg",
           "calendar_url": "https://mrsmalls.com/listing/upcoming-theatre-events/",
           "stale": false,
-          "show_count": 16,
+          "show_count": 17,
           "shows": [
             {
               "artist": "Smif-N-Wessun",
@@ -58,6 +58,13 @@
               "ticket_url": "https://www.ticketweb.com/event/saxsquatch-the-conspiracy-mr-smalls-theatre-tickets/14363464"
             },
             {
+              "artist": "Lettuce",
+              "show_date": "2027-03-05",
+              "show_time": "20:00:00",
+              "support_acts": [],
+              "ticket_url": "https://www.ticketweb.com/event/lettuce-fresh-produce-tour-mr-smalls-theatre-tickets/15090633"
+            },
+            {
               "artist": "Yoke Lore",
               "show_date": "2027-03-06",
               "show_time": "20:00:00",
@@ -95,13 +102,6 @@
               "show_time": "19:30:00",
               "support_acts": [],
               "ticket_url": "https://www.ticketweb.com/event/shalerpalooza-xi-rock-n-roll-mr-smalls-theatre-tickets/14347044"
-            },
-            {
-              "artist": "Noah Rinker",
-              "show_date": "2027-04-06",
-              "show_time": "20:00:00",
-              "support_acts": [],
-              "ticket_url": "https://www.ticketweb.com/event/noah-rinker-mr-smalls-theatre-tickets/14425084"
             }
           ]
         },
@@ -141,7 +141,7 @@
           "cover": "assets/covers/club-cafe-pgh.jpg",
           "calendar_url": "https://www.clubcafelive.com/upcoming-shows",
           "stale": false,
-          "show_count": 17,
+          "show_count": 19,
           "shows": [
             {
               "artist": "Magnolia Boulevard w/ Madison Hughes",
@@ -163,6 +163,13 @@
               "show_time": "20:00:00",
               "support_acts": [],
               "ticket_url": "https://www.ticketweb.com/event/bill-deasys-annual-boxing-day-club-cafe-tickets/15092833"
+            },
+            {
+              "artist": "A Ray Charles Review performed by Clinton Clegg w/ backing band Check Your Bucket",
+              "show_date": "2026-12-30",
+              "show_time": "16:00:00",
+              "support_acts": [],
+              "ticket_url": "https://www.ticketweb.com/event/a-ray-charles-review-performed-club-cafe-tickets/15118583"
             },
             {
               "artist": "A Ray Charles Review performed by Clinton Clegg w/ backing band Check Your Bucket",
@@ -219,13 +226,6 @@
               "show_time": "20:00:00",
               "support_acts": [],
               "ticket_url": "https://www.ticketweb.com/event/joey-harkum-club-cafe-tickets/14385074"
-            },
-            {
-              "artist": "Low Water",
-              "show_date": "2027-02-19",
-              "show_time": "20:00:00",
-              "support_acts": [],
-              "ticket_url": "https://www.ticketweb.com/event/low-water-club-cafe-tickets/15067943"
             }
           ]
         },
@@ -238,7 +238,7 @@
           "cover": "assets/covers/roxian-theatre-pgh.jpg",
           "calendar_url": "https://www.roxiantheatre.com/",
           "stale": false,
-          "show_count": 17,
+          "show_count": 18,
           "shows": [
             {
               "artist": "Bone Thugs-N-Harmony",
