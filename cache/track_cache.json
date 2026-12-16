@@ -8496,5 +8496,56 @@
       "artist": "VNV Nation"
     }
   ],
-  "Beauty Slap wsg / TIZA & Royal Haunts": []
+  "Beauty Slap wsg / TIZA & Royal Haunts": [],
+  "Mr. Brock of Modest Mouse with Special Guest Kevin Morby (solo)": [
+    {
+      "uri": "spotify:track:1qUvobcy39y7vFskw2ZHAx",
+      "name": "100,000",
+      "artist": "Kevin Morby"
+    },
+    {
+      "uri": "spotify:track:30l8jqVysaGj7bPcGSVUgD",
+      "name": "Beautiful Strangers",
+      "artist": "Kevin Morby"
+    },
+    {
+      "uri": "spotify:track:5rjtzSA5VBWg7zmuOGg5Dz",
+      "name": "PBJ",
+      "artist": "Kevin Morby"
+    }
+  ],
+  "Mark Dignam & Friends \"Calm Before the Storm\" A Celebration of Irish Music, Culture & Tribute to Glen Hansard": [
+    {
+      "uri": "spotify:track:40gjFISWufq2pDTgRjeu1z",
+      "name": "What Happens When The Heart Just Stops (Funkhaus Version)",
+      "artist": "Glen Hansard"
+    },
+    {
+      "uri": "spotify:track:7oFCqRce7JYQHoLQ3yAK6f",
+      "name": "Song of Good Hope",
+      "artist": "Glen Hansard"
+    },
+    {
+      "uri": "spotify:track:0MO9iCPPCwH3SmNtJBD3C1",
+      "name": "When Your Mind's Made Up (Funkhaus Version)",
+      "artist": "Glen Hansard"
+    }
+  ],
+  "The Interrupters": [
+    {
+      "uri": "spotify:track:60FJeNTK5edr72G2xtCWuP",
+      "name": "She's Kerosene",
+      "artist": "The Interrupters"
+    },
+    {
+      "uri": "spotify:track:2MWC3IWfhh3IteOUPbtogB",
+      "name": "She Got Arrested",
+      "artist": "The Interrupters"
+    },
+    {
+      "uri": "spotify:track:6aPyTOZZheIVT5q1TVlRYD",
+      "name": "Take Back The Power",
+      "artist": "The Interrupters"
+    }
+  ]
 }
