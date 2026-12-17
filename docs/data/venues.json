@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T17:16:46.663804+00:00",
+  "generated_at": "2026-12-17T13:10:44.140823+00:00",
   "cities": [
     {
       "name": "Pittsburgh",
@@ -13,7 +13,7 @@
           "cover": "assets/covers/mr-smalls-theatre-pgh.jpg",
           "calendar_url": "https://mrsmalls.com/listing/upcoming-theatre-events/",
           "stale": false,
-          "show_count": 17,
+          "show_count": 18,
           "shows": [
             {
               "artist": "Smif-N-Wessun",
@@ -144,13 +144,6 @@
           "show_count": 19,
           "shows": [
             {
-              "artist": "Magnolia Boulevard w/ Madison Hughes",
-              "show_date": "2026-12-16",
-              "show_time": "20:00:00",
-              "support_acts": [],
-              "ticket_url": "https://www.ticketweb.com/event/magnolia-boulevard-w-madison-hughes-club-cafe-tickets/14996973"
-            },
-            {
               "artist": "Royal Haunts X SENSEISHUN",
               "show_date": "2026-12-18",
               "show_time": "21:00:00",
@@ -226,6 +219,13 @@
               "show_time": "20:00:00",
               "support_acts": [],
               "ticket_url": "https://www.ticketweb.com/event/joey-harkum-club-cafe-tickets/14385074"
+            },
+            {
+              "artist": "Georgia & Kaston",
+              "show_date": "2027-02-13",
+              "show_time": "15:00:00",
+              "support_acts": [],
+              "ticket_url": "https://www.ticketweb.com/event/georgia-kaston-club-cafe-tickets/15119623"
             }
           ]
         },
@@ -238,7 +238,7 @@
           "cover": "assets/covers/roxian-theatre-pgh.jpg",
           "calendar_url": "https://www.roxiantheatre.com/",
           "stale": false,
-          "show_count": 18,
+          "show_count": 19,
           "shows": [
             {
               "artist": "Bone Thugs-N-Harmony",
