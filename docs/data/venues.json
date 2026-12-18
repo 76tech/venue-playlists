@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T13:10:44.140823+00:00",
+  "generated_at": "2026-12-18T12:50:50.871493+00:00",
   "cities": [
     {
       "name": "Pittsburgh",
@@ -13,7 +13,7 @@
           "cover": "assets/covers/mr-smalls-theatre-pgh.jpg",
           "calendar_url": "https://mrsmalls.com/listing/upcoming-theatre-events/",
           "stale": false,
-          "show_count": 18,
+          "show_count": 19,
           "shows": [
             {
               "artist": "Smif-N-Wessun",
@@ -358,7 +358,7 @@
           "cover": "assets/covers/spirit-hall-pgh.jpg",
           "calendar_url": "https://www.spiritpgh.com/calendar",
           "stale": false,
-          "show_count": 8,
+          "show_count": 9,
           "shows": [
             {
               "artist": "Merce Lemon",
@@ -403,6 +403,15 @@
                 "Public Works"
               ],
               "ticket_url": "https://www.ticketmaster.com/mod-sun-dont-be-a-poet-pittsburgh-pennsylvania-03-01-2027/event/1600656DB679A970"
+            },
+            {
+              "artist": "High June",
+              "show_date": "2027-03-02",
+              "show_time": "19:00:00",
+              "support_acts": [
+                "Cadalay"
+              ],
+              "ticket_url": "https://www.ticketmaster.com/high-june-pittsburgh-pennsylvania-03-02-2027/event/1600658BC172C0E2"
             },
             {
               "artist": "Roar",

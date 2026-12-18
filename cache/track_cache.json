@@ -8617,5 +8617,39 @@
       "name": "From Ruin... We Rise",
       "artist": "Shadow of Intent"
     }
+  ],
+  "Donna the Buffalo": [
+    {
+      "uri": "spotify:track:0wgEtvVLi4ZJZPvYLM3omN",
+      "name": "No Place Like The Right Time",
+      "artist": "Donna The Buffalo"
+    },
+    {
+      "uri": "spotify:track:6Q8UmlVjYbwVwaVJWYrKF9",
+      "name": "Positive Friction",
+      "artist": "Donna The Buffalo"
+    },
+    {
+      "uri": "spotify:track:7nq8HLucAxPPZVkUELybe1",
+      "name": "Seminole Wind",
+      "artist": "Donna The Buffalo"
+    }
+  ],
+  "High June": [
+    {
+      "uri": "spotify:track:4FhNZG5Jqe4NcChSoY3D55",
+      "name": "You're Sorry",
+      "artist": "High June"
+    },
+    {
+      "uri": "spotify:track:7gH4MoqoPCvtwFVaVT8tuj",
+      "name": "Coming Home Soon - 2024 Remaster",
+      "artist": "High June"
+    },
+    {
+      "uri": "spotify:track:7As75bVN7D6I4c8raQXTj7",
+      "name": "Let You Go",
+      "artist": "High June"
+    }
   ]
 }
