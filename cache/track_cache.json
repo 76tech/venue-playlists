@@ -8651,5 +8651,23 @@
       "name": "Let You Go",
       "artist": "High June"
     }
-  ]
+  ],
+  "Tell Me Lies - A Tribute to Fleetwood Mac": [
+    {
+      "uri": "spotify:track:08o75xMKmGrKny6GsXrNJW",
+      "name": "Little Lies",
+      "artist": "Fleetwood Mac"
+    },
+    {
+      "uri": "spotify:track:4CoSCPlKNrWli7E5kFtbcl",
+      "name": "Little Lies - 2017 Remaster",
+      "artist": "Fleetwood Mac"
+    },
+    {
+      "uri": "spotify:track:19Ym5Sg0YyOCa6ao21bdoG",
+      "name": "Gypsy",
+      "artist": "Fleetwood Mac"
+    }
+  ],
+  "K-Pop Night": []
 }

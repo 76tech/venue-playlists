@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T12:50:50.871493+00:00",
+  "generated_at": "2026-12-19T12:14:52.731238+00:00",
   "cities": [
     {
       "name": "Pittsburgh",
@@ -13,7 +13,7 @@
           "cover": "assets/covers/mr-smalls-theatre-pgh.jpg",
           "calendar_url": "https://mrsmalls.com/listing/upcoming-theatre-events/",
           "stale": false,
-          "show_count": 19,
+          "show_count": 21,
           "shows": [
             {
               "artist": "Smif-N-Wessun",
@@ -21,6 +21,13 @@
               "show_time": "20:00:00",
               "support_acts": [],
               "ticket_url": "https://www.ticketweb.com/event/smif-n-wessun-hosted-by-mr-smalls-theatre-tickets/14447094"
+            },
+            {
+              "artist": "Tell Me Lies - A Tribute to Fleetwood Mac",
+              "show_date": "2027-01-31",
+              "show_time": "19:00:00",
+              "support_acts": [],
+              "ticket_url": "https://www.ticketweb.com/event/tell-me-lies-mr-smalls-theatre-tickets/15121313"
             },
             {
               "artist": "Rjd2",
@@ -58,6 +65,13 @@
               "ticket_url": "https://www.ticketweb.com/event/saxsquatch-the-conspiracy-mr-smalls-theatre-tickets/14363464"
             },
             {
+              "artist": "K-Pop Night",
+              "show_date": "2027-02-20",
+              "show_time": "20:00:00",
+              "support_acts": [],
+              "ticket_url": "https://www.ticketweb.com/event/k-pop-night-mr-smalls-theatre-tickets/15115823"
+            },
+            {
               "artist": "Lettuce",
               "show_date": "2027-03-05",
               "show_time": "20:00:00",
@@ -86,22 +100,6 @@
                 "Gloryhammer"
               ],
               "ticket_url": "https://www.ticketweb.com/event/beast-in-black-gloryhammer-mr-smalls-theatre-tickets/15053063"
-            },
-            {
-              "artist": "Rasputina",
-              "show_date": "2027-04-01",
-              "show_time": "20:00:00",
-              "support_acts": [
-                "Buffalo Nichols"
-              ],
-              "ticket_url": "https://www.ticketweb.com/event/rasputina-buffalo-nichols-mr-smalls-theatre-tickets/14450624"
-            },
-            {
-              "artist": "Shalerpalooza XI Rock N Roll Rebirth The Return - Class Funds Concert Benefiting Shaler Area High School Students",
-              "show_date": "2027-04-03",
-              "show_time": "19:30:00",
-              "support_acts": [],
-              "ticket_url": "https://www.ticketweb.com/event/shalerpalooza-xi-rock-n-roll-mr-smalls-theatre-tickets/14347044"
             }
           ]
         },
@@ -141,15 +139,8 @@
           "cover": "assets/covers/club-cafe-pgh.jpg",
           "calendar_url": "https://www.clubcafelive.com/upcoming-shows",
           "stale": false,
-          "show_count": 19,
+          "show_count": 18,
           "shows": [
-            {
-              "artist": "Royal Haunts X SENSEISHUN",
-              "show_date": "2026-12-18",
-              "show_time": "21:00:00",
-              "support_acts": [],
-              "ticket_url": "https://www.ticketweb.com/event/royal-haunts-x-senseishun-club-cafe-tickets/15084513"
-            },
             {
               "artist": "Bill Deasy's Annual Boxing Day",
               "show_date": "2026-12-26",
@@ -226,6 +217,13 @@
               "show_time": "15:00:00",
               "support_acts": [],
               "ticket_url": "https://www.ticketweb.com/event/georgia-kaston-club-cafe-tickets/15119623"
+            },
+            {
+              "artist": "Low Water",
+              "show_date": "2027-02-19",
+              "show_time": "20:00:00",
+              "support_acts": [],
+              "ticket_url": "https://www.ticketweb.com/event/low-water-club-cafe-tickets/15067943"
             }
           ]
         },
@@ -238,17 +236,8 @@
           "cover": "assets/covers/roxian-theatre-pgh.jpg",
           "calendar_url": "https://www.roxiantheatre.com/",
           "stale": false,
-          "show_count": 19,
+          "show_count": 18,
           "shows": [
-            {
-              "artist": "Bone Thugs-N-Harmony",
-              "show_date": "2026-12-18",
-              "show_time": "19:00:00",
-              "support_acts": [
-                "Sean Ski"
-              ],
-              "ticket_url": "https://www.ticketmaster.com/bone-thugsnharmony-mckees-rocks-pennsylvania-12-18-2026/event/1600653DD8F9E128"
-            },
             {
               "artist": "Portugal. The Man",
               "show_date": "2027-01-10",
@@ -346,6 +335,13 @@
                 "Sunbloc"
               ],
               "ticket_url": "https://www.ticketmaster.com/four-year-strong-rise-or-die-mckees-rocks-pennsylvania-03-21-2027/event/1600654ED19BA0C1"
+            },
+            {
+              "artist": "The Laurie Berkner Band",
+              "show_date": "2027-04-04",
+              "show_time": "10:00:00",
+              "support_acts": [],
+              "ticket_url": "https://www.ticketmaster.com/laurie-berkner-morning-show-fully-seated-mckees-rocks-pennsylvania-04-04-2027/event/1600652AAB117C60"
             }
           ]
         },
