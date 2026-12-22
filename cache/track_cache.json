@@ -8669,5 +8669,23 @@
       "artist": "Fleetwood Mac"
     }
   ],
-  "K-Pop Night": []
+  "K-Pop Night": [],
+  "The Machine": [],
+  "Ty Segall": [
+    {
+      "uri": "spotify:track:15twZc5JNNAvg7Y49tuY0w",
+      "name": "Feel",
+      "artist": "Ty Segall"
+    },
+    {
+      "uri": "spotify:track:1bShWI36VQ686EHVo3uxS3",
+      "name": "Every 1's a Winner",
+      "artist": "Ty Segall"
+    },
+    {
+      "uri": "spotify:track:5EbTamOuKNYlEsOUGc51kE",
+      "name": "My Lady's On Fire",
+      "artist": "Ty Segall"
+    }
+  ]
 }
