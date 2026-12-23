@@ -8687,5 +8687,22 @@
       "name": "My Lady's On Fire",
       "artist": "Ty Segall"
     }
+  ],
+  "SunSquabi": [
+    {
+      "uri": "spotify:track:0PHxJkFvSiRNUYU30iNAzz",
+      "name": "Cinnamon",
+      "artist": "SunSquabi"
+    },
+    {
+      "uri": "spotify:track:4Z8qmRtrwLynVX4GMlUmjM",
+      "name": "Just A Little",
+      "artist": "SunSquabi"
+    },
+    {
+      "uri": "spotify:track:1cs7HeOLNf8phc48xpWScr",
+      "name": "Cloudburst",
+      "artist": "SunSquabi"
+    }
   ]
 }
