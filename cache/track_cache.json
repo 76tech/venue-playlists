@@ -8704,5 +8704,22 @@
       "name": "Cloudburst",
       "artist": "SunSquabi"
     }
+  ],
+  "Hazlett": [
+    {
+      "uri": "spotify:track:7t0ohvf7w4e8VacR124wbA",
+      "name": "doing my best",
+      "artist": "Hazlett"
+    },
+    {
+      "uri": "spotify:track:1oAL2vAd50idyFKhGQ0tjv",
+      "name": "Blame The Moon",
+      "artist": "Hazlett"
+    },
+    {
+      "uri": "spotify:track:35Tzu0ZfS2YoDNsHfFIR7a",
+      "name": "queen of the season",
+      "artist": "Hazlett"
+    }
   ]
 }

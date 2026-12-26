@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T13:52:26.828202+00:00",
+  "generated_at": "2026-12-26T13:10:36.004943+00:00",
   "cities": [
     {
       "name": "Pittsburgh",
@@ -352,7 +352,7 @@
           "cover": "assets/covers/spirit-hall-pgh.jpg",
           "calendar_url": "https://www.spiritpgh.com/calendar",
           "stale": false,
-          "show_count": 9,
+          "show_count": 10,
           "shows": [
             {
               "artist": "Merce Lemon",
@@ -422,6 +422,13 @@
                 "Blackwater Holylight"
               ],
               "ticket_url": "https://www.ticketmaster.com/elder-21-pittsburgh-pennsylvania-04-03-2027/event/1600655DAA887F7C"
+            },
+            {
+              "artist": "Hazlett",
+              "show_date": "2027-04-25",
+              "show_time": "19:00:00",
+              "support_acts": [],
+              "ticket_url": "https://www.ticketmaster.com/hazlett-pittsburgh-pennsylvania-04-25-2027/event/160064CCA14D7851"
             }
           ]
         }
