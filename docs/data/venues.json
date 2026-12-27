@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T13:10:36.004943+00:00",
+  "generated_at": "2026-12-27T13:23:30.658211+00:00",
   "cities": [
     {
       "name": "Pittsburgh",
@@ -137,15 +137,8 @@
           "cover": "assets/covers/club-cafe-pgh.jpg",
           "calendar_url": "https://www.clubcafelive.com/upcoming-shows",
           "stale": false,
-          "show_count": 18,
+          "show_count": 17,
           "shows": [
-            {
-              "artist": "Bill Deasy's Annual Boxing Day",
-              "show_date": "2026-12-26",
-              "show_time": "20:00:00",
-              "support_acts": [],
-              "ticket_url": "https://www.ticketweb.com/event/bill-deasys-annual-boxing-day-club-cafe-tickets/15092833"
-            },
             {
               "artist": "A Ray Charles Review performed by Clinton Clegg w/ backing band Check Your Bucket",
               "show_date": "2026-12-30",
@@ -222,6 +215,13 @@
               "show_time": "20:00:00",
               "support_acts": [],
               "ticket_url": "https://www.ticketweb.com/event/low-water-club-cafe-tickets/15067943"
+            },
+            {
+              "artist": "Rodeo w/ special guest Long Gone",
+              "show_date": "2027-02-23",
+              "show_time": "20:00:00",
+              "support_acts": [],
+              "ticket_url": "https://www.ticketweb.com/event/rodeo-w-special-guest-long-club-cafe-tickets/15102203"
             }
           ]
         },
@@ -352,7 +352,7 @@
           "cover": "assets/covers/spirit-hall-pgh.jpg",
           "calendar_url": "https://www.spiritpgh.com/calendar",
           "stale": false,
-          "show_count": 10,
+          "show_count": 11,
           "shows": [
             {
               "artist": "Merce Lemon",
@@ -429,6 +429,13 @@
               "show_time": "19:00:00",
               "support_acts": [],
               "ticket_url": "https://www.ticketmaster.com/hazlett-pittsburgh-pennsylvania-04-25-2027/event/160064CCA14D7851"
+            },
+            {
+              "artist": "GATTA MORTA (21+)",
+              "show_date": "2027-04-26",
+              "show_time": "19:00:00",
+              "support_acts": [],
+              "ticket_url": "https://www.ticketmaster.com/gatta-morta-21-pittsburgh-pennsylvania-04-26-2027/event/16006584C2BAD80C"
             }
           ]
         }
