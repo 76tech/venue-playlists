@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T13:23:30.658211+00:00",
+  "generated_at": "2026-12-28T16:44:44.579767+00:00",
   "cities": [
     {
       "name": "Pittsburgh",
@@ -13,7 +13,7 @@
           "cover": "assets/covers/mr-smalls-theatre-pgh.jpg",
           "calendar_url": "https://mrsmalls.com/listing/upcoming-theatre-events/",
           "stale": false,
-          "show_count": 24,
+          "show_count": 25,
           "shows": [
             {
               "artist": "Smif-N-Wessun",
