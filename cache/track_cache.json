@@ -8739,5 +8739,22 @@
       "name": "Prophecy",
       "artist": "Soulfly"
     }
+  ],
+  "Mat Kearney": [
+    {
+      "uri": "spotify:track:23MG7PAYUQp0esP2dzWHWj",
+      "name": "Nothing Left To Lose",
+      "artist": "Mat Kearney"
+    },
+    {
+      "uri": "spotify:track:0RUXHlYhA057fCOe2vqIqu",
+      "name": "Ships In The Night",
+      "artist": "Mat Kearney"
+    },
+    {
+      "uri": "spotify:track:1tC06ICIPC5r2tdn6s5s3G",
+      "name": "Undeniable",
+      "artist": "Mat Kearney"
+    }
   ]
 }
