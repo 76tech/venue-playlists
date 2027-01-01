@@ -8756,5 +8756,22 @@
       "name": "Undeniable",
       "artist": "Mat Kearney"
     }
+  ],
+  "The HU": [
+    {
+      "uri": "spotify:track:7LSn5it9bQhJqyfEq1PM3l",
+      "name": "Wolf Totem",
+      "artist": "The HU"
+    },
+    {
+      "uri": "spotify:track:4VWia4zwaAj2QIkwQOKRKN",
+      "name": "Warrior Chant",
+      "artist": "The HU"
+    },
+    {
+      "uri": "spotify:track:6kEQjf29V60z01HgcQA50U",
+      "name": "Grey Hun",
+      "artist": "The HU"
+    }
   ]
 }
